@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("01-HolaMundo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e8c1a9c58744be48dc8169b8c88450b3d0ed459")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dde2fa388fe4d2c708f82742f8a023113aae0837")]
 [assembly: System.Reflection.AssemblyProductAttribute("01-HolaMundo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("01-HolaMundo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

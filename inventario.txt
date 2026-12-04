@@ -1,0 +1,5 @@
+P-101|Teclado Mecánico RGB|Periféricos|3250|12
+P-102|Mouse Óptico Gamer|Periféricos|1450|18
+P-103|Monitor LED 24 Pulg.|Pantallas|9800|3
+P-104|Memoria USB 64GB|Almacenamiento|650|25
+P-105|Router Wi-Fi Dual Band|Redes|2850|2

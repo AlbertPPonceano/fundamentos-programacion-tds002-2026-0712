@@ -306,6 +306,8 @@ static double CalcularTotalConItbis(double subtotal, double descuento)
 
 // ============================================================================
 // PARTE 4: REPORTE ESTADÍSTICO Y ALERTAS DE STOCK (Albert — 2026-0769)
+// Método Reporte Estadistico, uso del Ciclo FOR, Comando TryParse
+// Simulador de cuotas de prestamo bancario a lo largo de varios meses
 // ============================================================================
 
 static void MostrarReporteEstadistico(List<Producto> inventario)
